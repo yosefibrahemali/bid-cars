@@ -1,0 +1,2851 @@
+<!DOCTYPE html>
+<html lang="en">
+  <!--<< Header Area >>-->
+  <head>
+    <!-- ========== Meta Tags ========== -->
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="namespace-it" />
+    <meta
+      name="description"
+      content="Bid-Car - Car Dealer & Services"
+    />
+    <!-- ======== Page title ============ -->
+    <title>Bid-Car - Car Dealer & Services</title>
+    <!--<< Favcion >>-->
+     @yield('css')
+    <link rel="shortcut icon" href="{{asset('assets/img/favicon.svg')}}" />
+    <!--<< Bootstrap min.css >>-->
+    <link rel="stylesheet" href="{{asset('assets/css/bootstrap.min.css')}}" />
+    <!--<< All Min Css >>-->
+    <link rel="stylesheet" href="{{asset('assets/css/all.min.css')}}" />
+    <!--<< Animate.css >>-->
+    <link rel="stylesheet" href="{{asset('assets/css/animate.css')}}" />
+    <!--<< Magnific Popup.css >>-->
+    <link rel="stylesheet" href="{{asset('assets/css/magnific-popup.css')}}" />
+    <!--<< MeanMenu.css >>-->
+    <link rel="stylesheet" href="{{asset('assets/css/meanmenu.css')}}" />
+    <!--<< Swiper Bundle.css >>-->
+    <link rel="stylesheet" href="{{asset('assets/css/swiper-bundle.min.css')}}" />
+    <!--<< Nice Select.css >>-->
+    <link rel="stylesheet" href="{{asset('assets/css/nice-select.css')}}" />
+    <!--<< Color.css >>-->
+    <link rel="stylesheet" href="{{asset('assets/css/color.css')}}" />
+    <!--<< Main.css >>-->
+    <link rel="stylesheet" href="{{asset('assets/css/main.css')}}" />
+  </head>
+  <body>
+    <!-- Preloader Start -->
+    <div id="preloader" class="preloader">
+      <div class="animation-preloader">
+        <div class="spinner"></div>
+        <div class="txt-loading">
+          <span data-text-preloader="R" class="letters-loading"> R </span>
+          <span data-text-preloader="E" class="letters-loading"> E </span>
+          <span data-text-preloader="V" class="letters-loading"> V </span>
+          <span data-text-preloader="A" class="letters-loading"> A </span>
+          <span data-text-preloader="U" class="letters-loading"> U </span>
+          <span data-text-preloader="T" class="letters-loading"> T </span>
+          <span data-text-preloader="0" class="letters-loading"> O </span>
+        </div>
+        <p class="text-center">Loading</p>
+      </div>
+      <div class="loader">
+        <div class="row">
+          <div class="col-3 loader-section section-left">
+            <div class="bg"></div>
+          </div>
+          <div class="col-3 loader-section section-left">
+            <div class="bg"></div>
+          </div>
+          <div class="col-3 loader-section section-right">
+            <div class="bg"></div>
+          </div>
+          <div class="col-3 loader-section section-right">
+            <div class="bg"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+   
+
+
+    <!-- Back To Top Start -->
+    <button id="back-top" class="back-to-top">
+      <i class="fa-regular fa-arrow-up"></i>
+    </button>
+
+    <!-- Offcanvas Area Start -->
+    <div class="fix-area">
+      <div class="offcanvas__info">
+        <div class="offcanvas__wrapper">
+          <div class="offcanvas__content" >
+            <div
+              class="offcanvas__top mb-5 d-flex justify-content-between align-items-center"
+              style="background-color: rgb(135, 134, 134); border-radius: 18px;">
+              <div class="offcanvas__logo" >
+                <a href="/">
+                  <img src="{{asset('assets/img/logo/black-logo.svg')}}" alt="logo-img" />
+                </a>
+              </div>
+              <div class="offcanvas__close">
+                <button>
+                  <i class="fas fa-times"></i>
+                </button>
+              </div>
+            </div>
+            <p class="text d-none d-xl-block">
+              Nullam dignissim, ante scelerisque the is euismod fermentum odio
+              sem semper the is erat, a feugiat leo urna eget eros. Duis Aenean
+              a imperdiet risus.
+            </p>
+            <div class="mobile-menu fix mb-3"></div>
+            <div class="offcanvas__contact">
+              <h4>Contact Info</h4>
+              <ul>
+                {{-- <li class="d-flex align-items-center">
+                  <div class="offcanvas__contact-icon">
+                    <i class="fal fa-map-marker-alt"></i>
+                  </div>
+                 
+                </li> --}}
+                <li class="d-flex align-items-center">
+                  <div class="offcanvas__contact-icon mr-15">
+                    <i class="fal fa-envelope"></i>
+                  </div>
+                  <div class="offcanvas__contact-text">
+                    <a href="mailto:info@example.com"
+                      ><span class="mailto:bid.cars01@gmail.com"
+                        >bid.cars01@gmail.com</span
+                      ></a
+                    >
+                  </div>
+                </li>
+                
+              </ul>
+             
+              <div class="social-icon d-flex align-items-center">
+
+                <a href="https://t.me/beloqlh" target="_blank" rel="noopener noreferrer">
+                  <i class="fab fa-telegram"></i>
+                </a>
+                {{-- <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a> --}}
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="offcanvas__overlay"></div>
+
+    <!-- header  section start -->
+    <header id="header-sticky" class="navbar-2">
+      {{-- <div class="navbar-2-address-bar">
+        <div class="address-bar-content">
+          <p><i class="fa-regular fa-phone"></i> +218 91-1021888</p>
+         
+
+          <div class="d-flex align-items-center gap-3">
+            <div class="language-select">
+           
+            </div>
+            <div>
+              <hr style="width: 2px; height: 20px; background: #fff" />
+            </div>
+          
+          </div>
+        </div>
+      </div> --}}
+
+      <div class="container" style="background-color: rgb(135, 134, 134);">
+        <div class="row justify-content-between align-items-center">
+          <div class="col-6 col-md-4">
+            <div class="navbar-2-left">
+              <div class="navbar-2-logo">
+                <a href="/">
+                  <img src="{{asset('assets/img/logo/black-logo.svg')}}" alt="Bid-Cars" />
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-md-7">
+            <div class="navbar-2-right">
+              <!-- right -->
+              <!-- general menu -->
+              <div class="mean__menu-wrapper">
+                <div class="main-menu">
+                  <nav id="mobile-menu">
+                    <ul>
+                      <li class="has-dropdown active menu-thumb">
+                        <a href="/"> Home </a>
+                      
+                      </li>
+                      <li class="has-dropdown active d-xl-none">
+                        <a href="/" class="border-none">Home</a>
+                      </li>
+                     
+                    
+                    </ul>
+                  </nav>
+                </div>
+              </div>
+
+              <!-- user options -->
+              <div class="navbar-2-user-options">
+              
+
+                <div class="buttons">
+                  {{-- <a href="shop-cart.html" class="cart-button" data-count="10">
+                    <i class="fa-sharp fa-regular fa-bag-shopping"></i>
+                    <span id="cart-count">0</span>
+                  </a>
+                  <a href="login.html">
+                    <i class="fa-light fa-user"></i>
+                  </a> --}}
+
+                  <div class="header__hamburger d-xl-none my-auto">
+                    <div class="sidebar__toggle">
+                      <i class="fas fa-bars"></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    {{-- رسالة النجاح --}}
+    @if(session('success'))
+        <div class="alert alert-success">
+            {{ session('success') }}
+        </div>
+    @endif
+
+    {{-- رسالة الخطأ --}}
+    @if(session('error'))
+        <div class="alert alert-danger">
+            {{ session('error') }}
+        </div>
+    @endif
+
+    {{-- أو عرض جميع الأخطاء الناتجة عن الفاليديشن --}}
+    @if ($errors->any())
+        <div class="alert alert-danger">
+            <ul class="mb-0">
+                @foreach ($errors->all() as $error)
+                    <li>{{ $error }}</li>
+                @endforeach
+            </ul>
+        </div>
+    @endif
+
+
+    @yield('content')
+
+    <!-- Hero Section Start -->
+    {{-- <section
+      class="hero-section hero-1 bg-cover"
+      style="background-image: url('assets/img/hero/hero-bg.jpg')"
+        >
+      <div class="swiper-dot">
+        <div class="dot"></div>
+      </div>
+      <div class="container">
+        <div class="swiper hero-slider">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="row g-4 align-items-center">
+                <div class="col-lg-5">
+                  <div class="hero-content">
+                    <span>New in Stock</span>
+                    <h1>
+                      Explore The Next Generation <br />
+                      Of Cars
+                    </h1>
+                    <p>
+                      Discover cutting-edge innovation and exceptional
+                      performance the latest models crafted for tomorrow’s
+                      roadways.
+                    </p>
+                    <div class="hero-button">
+                      <a href="car-details.html" class="theme-btn hover-white"
+                        >Buy This Car
+                        <i class="fa-sharp fa-regular fa-arrow-right"></i
+                      ></a>
+                      <a href="about.html" class="link-btn">Explore More</a>
+                    </div>
+                    <div class="review-items">
+                      <img src="assets/img/hero/client.png" alt="img" />
+                      <div class="content">
+                        <h2><span class="count">1.5</span>k</h2>
+                        <p>Good Reviews</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-7">
+                  <div class="hero-image-items">
+                    <div class="hero-image">
+                      <img src="assets/img/hero/hero-car-1.png" alt="img" />
+                    </div>
+                    <div class="bg-shape">
+                      <img src="assets/img/hero/car-shape.png" alt="img" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="row g-4 align-items-center">
+                <div class="col-lg-5">
+                  <div class="hero-content">
+                    <span>New in Stock</span>
+                    <h1>
+                      Explore The Next Generation <br />
+                      Of Cars 2
+                    </h1>
+                    <p>
+                      Discover cutting-edge innovation and exceptional
+                      performance the latest models crafted for tomorrow’s
+                      roadways.
+                    </p>
+                    <div class="hero-button">
+                      <a href="car-details.html" class="theme-btn hover-white"
+                        >Buy This Car
+                        <i class="fa-sharp fa-regular fa-arrow-right"></i
+                      ></a>
+                      <a href="about.html" class="link-btn">Explore More</a>
+                    </div>
+                    <div class="review-items">
+                      <img src="assets/img/hero/client.png" alt="img" />
+                      <div class="content">
+                        <h2><span class="count">1.5</span>k</h2>
+                        <p>Good Reviews</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-7">
+                  <div class="hero-image-items">
+                    <div class="hero-image">
+                      <img src="assets/img/hero/hero-car-1.png" alt="img" />
+                    </div>
+                    <div class="bg-shape">
+                      <img src="assets/img/hero/car-shape.png" alt="img" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="row g-4 align-items-center">
+                <div class="col-lg-5">
+                  <div class="hero-content">
+                    <span>New in Stock</span>
+                    <h1>
+                      Explore The Next Generation <br />
+                      Of Cars 3
+                    </h1>
+                    <p>
+                      Discover cutting-edge innovation and exceptional
+                      performance the latest models crafted for tomorrow’s
+                      roadways.
+                    </p>
+                    <div class="hero-button">
+                      <a href="car-details.html" class="theme-btn hover-white"
+                        >Buy This Car
+                        <i class="fa-sharp fa-regular fa-arrow-right"></i
+                      ></a>
+                      <a href="about.html" class="link-btn">Explore More</a>
+                    </div>
+                    <div class="review-items">
+                      <img src="assets/img/hero/client.png" alt="img" />
+                      <div class="content">
+                        <h2><span class="count">1.5</span>k</h2>
+                        <p>Good Reviews</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-7">
+                  <div class="hero-image-items">
+                    <div class="hero-image">
+                      <img src="assets/img/hero/hero-car-1.png" alt="img" />
+                    </div>
+                    <div class="bg-shape">
+                      <img src="assets/img/hero/car-shape.png" alt="img" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section> --}}
+
+    <!-- About Section Start -->
+    {{-- <section class="about-section fix section-padding">
+      <div class="shape-img float-bob-x">
+        <img src="assets/img/about/taiyer.png" alt="img" />
+      </div>
+      <div class="container">
+        <div class="about-wrapper">
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-6">
+              <div class="about-image-items">
+                <div class="about-img">
+                  <img
+                    src="assets/img/about/01.jpg"
+                    alt="img"
+                    class="img-custom-anim-left wow fadeInUp"
+                    data-wow-delay=".3s"
+                  />
+                  <div
+                    class="about-image-2 img-custom-anim-top wow fadeInUp"
+                    data-wow-delay=".5s"
+                  >
+                    <img src="assets/img/about/02.jpg" alt="img" />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="about-content">
+                <div class="section-title">
+                  <h6 class="wow fadeInUp">About Us</h6>
+                  <h2 class="wow fadeInUp" data-wow-delay=".3s">
+                    Redefining the Car Showroom Experience
+                  </h2>
+                </div>
+                <p class="wow fadeInUp" data-wow-delay=".5s">
+                  At our showroom, we redefine the car buying experience with
+                  exceptional service, cutting-edge vehicles, and
+                  customer-focused solutions tailored to your needs.
+                </p>
+                <div class="list-area">
+                  <ul class="wow fadeInUp" data-wow-delay=".3s">
+                    <li>
+                      <i class="fa-solid fa-circle-check"></i>
+                      Customer-Centric Approach
+                    </li>
+                    <li>
+                      <i class="fa-solid fa-circle-check"></i>
+                      Comprehensive Vehicle Selection
+                    </li>
+                    <li>
+                      <i class="fa-solid fa-circle-check"></i>
+                      Test Drive Convenience
+                    </li>
+                  </ul>
+                  <ul class="wow fadeInUp" data-wow-delay=".5s">
+                    <li>
+                      <i class="fa-solid fa-circle-check"></i>
+                      Customer-Centric Approach
+                    </li>
+                    <li>
+                      <i class="fa-solid fa-circle-check"></i>
+                      Comprehensive Vehicle Selection
+                    </li>
+                    <li>
+                      <i class="fa-solid fa-circle-check"></i>
+                      Test Drive Convenience
+                    </li>
+                  </ul>
+                </div>
+                <div class="about-author">
+                  <div class="about-button wow fadeInUp" data-wow-delay=".3s">
+                    <a href="about.html" class="theme-btn">
+                      About Revauto <i class="fa-regular fa-car"></i>
+                    </a>
+                  </div>
+                  <div class="author-icon wow fadeInUp" data-wow-delay=".5s">
+                    <div class="icon">
+                      <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div class="content">
+                      <span>Call For Help</span>
+                      <h5>
+                        <a href="tel:+7045550127">+(704) 555-0127</a>
+                      </h5>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section> --}}
+
+    <!-- Car Section Start -->
+    {{-- <section class="car-section fix section-padding section-bg">
+      <div class="container">
+        <div class="section-title-area">
+          <div class="section-title">
+            <h2 class="wow fadeInUp" data-wow-delay=".3s">New Arrival</h2>
+          </div>
+        </div>
+        <div class="car-section-3-short">
+          <div class="left-section">
+            <button class="car-section-3-active">All</button>
+            <button>Car</button>
+            <button>Jeep</button>
+            <button>Sports</button>
+            <button>Electric</button>
+            <button>Hybrid</button>
+          </div>
+          <div class="right-section">
+            <button class="car-section-3-active-right">Latest</button>
+            <button>Popular</button>
+            <button>On Sale</button>
+            <button class="d-flex align-items-center gap-1">
+              <svg
+                stroke="currentColor"
+                fill="none"
+                stroke-width="2"
+                viewBox="0 0 24 24"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                height="200px"
+                width="200px"
+                xmlns="http://www.w3.org/2000/svg"
+                style="width: 20px; height: auto"
+              >
+                <path d="m3 16 4 4 4-4"></path>
+                <path d="M7 20V4"></path>
+                <path d="m21 8-4-4-4 4"></path>
+                <path d="M17 4v16"></path>
+              </svg>
+              <span>Price</span>
+            </button>
+          </div>
+        </div>
+        <div class="tab-content">
+          <div id="All" class="tab-pane fade show active">
+            <div class="row">
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">Ford Mustang</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/01.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$175,270</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">Toyota Supra</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/02.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$275,500</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">Porsche 911</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/03.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$245,500</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">Chevrolet Camaro</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/04.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$120,100</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">BMW M3</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/05.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$240,450</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">Ferrari F8 Tributo</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/06.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$125,500</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div id="Jeep" class="tab-pane fade">
+            <div class="row">
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">Ford Mustang</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/01.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$175,270</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">Toyota Supra</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/02.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$275,500</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">Porsche 911</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/03.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$245,500</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">Chevrolet Camaro</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/04.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$120,100</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">BMW M3</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/05.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$240,450</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">Ferrari F8 Tributo</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/06.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$125,500</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div id="Sports" class="tab-pane fade">
+            <div class="row">
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">Ford Mustang</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/01.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$175,270</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">Toyota Supra</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/02.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$275,500</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">Porsche 911</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/03.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$245,500</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">Chevrolet Camaro</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/04.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$120,100</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">BMW M3</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/05.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$240,450</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">Ferrari F8 Tributo</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/06.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$125,500</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div id="Electric" class="tab-pane fade">
+            <div class="row">
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">Ford Mustang</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/01.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$175,270</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">Toyota Supra</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/02.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$275,500</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">Porsche 911</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/03.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$245,500</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">Chevrolet Camaro</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/04.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$120,100</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">BMW M3</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/05.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$240,450</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">Ferrari F8 Tributo</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/06.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$125,500</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div id="Hybrid" class="tab-pane fade">
+            <div class="row">
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">Ford Mustang</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/01.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$175,270</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">Toyota Supra</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/02.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$275,500</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">Porsche 911</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/03.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$245,500</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">Chevrolet Camaro</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/04.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$120,100</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">BMW M3</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/05.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$240,450</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">Ferrari F8 Tributo</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/06.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$125,500</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div id="Car" class="tab-pane fade">
+            <div class="row">
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">Ford Mustang</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/01.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$175,270</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">Toyota Supra</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/02.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$275,500</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">Porsche 911</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/03.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$245,500</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">Chevrolet Camaro</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/04.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$120,100</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">BMW M3</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/05.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$240,450</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-4 col-lg-6 col-md-6">
+                <div class="car-box-items">
+                  <div class="car-titile">
+                    <h4><a href="car-details.html">Ferrari F8 Tributo</a></h4>
+                    <p>Sport</p>
+                  </div>
+                  <a href="wishlist.html" class="icon"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                  <div class="car-image">
+                    <img src="assets/img/car/06.png" alt="img" />
+                  </div>
+                  <div class="car-list-items">
+                    <ul>
+                      <li>
+                        <i class="fa-regular fa-gas-pump"></i>
+                        Diesel
+                      </li>
+                      <li>
+                        <i class="fa-solid fa-steering-wheel"></i>
+                        Manual
+                      </li>
+                      <li>
+                        <i class="fa-light fa-users"></i>
+                        4 People
+                      </li>
+                      <li>
+                        <i class="fa-sharp fa-light fa-gauge"></i>
+                        1270 km
+                      </li>
+                    </ul>
+                    <div class="price-items">
+                      <h3>$125,500</h3>
+                      <div class="d-flex align-items-lg-center gap-2">
+                        <a href="car-details.html" class="theme-btn"
+                          >View More</a
+                        >
+                        <button class="add-to-cart">
+                          <i class="fa-solid fa-cart-circle-plus"></i>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section> --}}
+
+    <!-- Feature Section Start -->
+    {{-- <section class="feature-section fix section-padding">
+      <div class="container">
+        <div class="row g-4">
+          <div
+            class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp"
+            data-wow-delay=".3s"
+          >
+            <div class="feature-box-items">
+              <div class="number">01</div>
+              <div class="content">
+                <h3>Variety of Cars</h3>
+                <p>
+                  Explore our wide variety of cars, each designed to deliver
+                  exceptional performance, luxury, and innovation.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp"
+            data-wow-delay=".5s"
+          >
+            <div class="feature-box-items">
+              <div class="number">02</div>
+              <div class="content">
+                <h3>Competitive Pricing</h3>
+                <p>
+                  Explore our wide variety of cars, each designed to deliver
+                  exceptional performance, luxury, and innovation.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp"
+            data-wow-delay=".7s"
+          >
+            <div class="feature-box-items">
+              <div class="number">03</div>
+              <div class="content">
+                <h3>24/7 support</h3>
+                <p>
+                  Explore our wide variety of cars, each designed to deliver
+                  exceptional performance, luxury, and innovation.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section> --}}
+
+    <!-- Feature Car Section Start -->
+    {{-- <section class="feature-car-section fix section-padding section-bg-black">
+      <div class="car-shape float-bob-x">
+        <img src="assets/img/car-shape.png" alt="img" />
+      </div>
+      <div class="container">
+        <div class="feature-car-wrapper">
+          <div class="row g-4 align-items-center">
+            <div class="col-lg-6">
+              <div class="feature-car-content">
+                <div class="section-title">
+                  <h6 class="wow fadeInUp">Features Car</h6>
+                  <h2 class="text-white wow fadeInUp" data-wow-delay=".3s">
+                    Sign Up and Never Miss a Deal Again
+                  </h2>
+                </div>
+                <p
+                  class="mt-3 mt-md-0 text-white wow fadeInUp"
+                  data-wow-delay=".5s"
+                >
+                  We are committed to providing our customers with exceptional
+                  service, competitive pricing, and a wide range of vehicles to
+                  choose from.
+                </p>
+                <div class="feature-button">
+                  <a
+                    href="contact.html"
+                    class="theme-btn hover-white wow fadeInUp"
+                    data-wow-delay=".3s"
+                    >Get Started <i class="fa-regular fa-car"></i
+                  ></a>
+                  <div class="review-items wow fadeInUp" data-wow-delay=".5s">
+                    <img src="assets/img/hero/client.png" alt="img" />
+                    <div class="content">
+                      <h2><span class="count">1.5</span>k</h2>
+                      <p>Good Reviews</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-5 wow fadeInUp" data-wow-delay=".3s">
+              <div class="car-list-box">
+                <h3>Find Your Car</h3>
+                <div class="row g-4">
+                  <div class="col-md-12">
+                    <div class="form-clt">
+                      <span>Branch</span>
+                      <div class="nice-select" tabindex="0">
+                        <span class="current"> All Branch </span>
+                        <ul class="list">
+                          <li data-value="1" class="option selected focus">
+                            All Branch
+                          </li>
+                          <li data-value="1" class="option">Branch 01</li>
+                          <li data-value="1" class="option">Branch 02</li>
+                          <li data-value="1" class="option">Branch 03</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-12">
+                    <div class="form-clt">
+                      <span>Make</span>
+                      <div class="nice-select" tabindex="0">
+                        <span class="current"> All Make </span>
+                        <ul class="list">
+                          <li data-value="1" class="option selected focus">
+                            All Make
+                          </li>
+                          <li data-value="1" class="option">Style 01</li>
+                          <li data-value="1" class="option">Style 02</li>
+                          <li data-value="1" class="option">Style 03</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-12">
+                    <div class="form-clt">
+                      <span>Model</span>
+                      <div class="nice-select" tabindex="0">
+                        <span class="current"> All Model </span>
+                        <ul class="list">
+                          <li data-value="1" class="option selected focus">
+                            All Model
+                          </li>
+                          <li data-value="1" class="option">Model 01</li>
+                          <li data-value="1" class="option">Model 02</li>
+                          <li data-value="1" class="option">Model 03</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-12">
+                    <button type="submit" class="theme-btn">SEARCH</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section> --}}
+
+    <!-- Counter Section Start -->
+    {{-- <section class="counter-section fix section-padding">
+      <div class="container">
+        <div class="counter-wrapper">
+          <div class="counter-box wow fadeInUp" data-wow-delay=".2s">
+            <div class="content">
+              <h2><span class="count">25</span>+</h2>
+              <p>Years Experience</p>
+            </div>
+          </div>
+          <div class="counter-box active wow fadeInUp" data-wow-delay=".4s">
+            <div class="content">
+              <h2><span class="count">155</span>+</h2>
+              <p>Vehicle Brands</p>
+            </div>
+          </div>
+          <div class="counter-box wow fadeInUp" data-wow-delay=".6s">
+            <div class="content">
+              <h2><span class="count">150</span>+</h2>
+              <p>Vehicle Brands</p>
+            </div>
+          </div>
+          <div class="counter-box wow fadeInUp" data-wow-delay=".8s">
+            <div class="content">
+              <h2><span class="count">25</span>+</h2>
+              <p>Years Experience</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section> --}}
+
+    <!-- Testimonial Section Start -->
+    {{-- <section class="testimonial-section fix section-padding section-bg">
+      <div class="container">
+        <div class="section-title-area">
+          <div class="section-title">
+            <h6 class="wow fadeInUp">Testimonials</h6>
+            <h2 class="wow fadeInUp" data-wow-delay=".3s">
+              What Our Clients Say
+            </h2>
+          </div>
+          <p class="wow fadeInUp" data-wow-delay=".5s">
+            These testimonials reflect positive customer <br />
+            process, helping build trust and appeal for your car <br />
+            showroom.
+          </p>
+        </div>
+        <div class="swiper testimonial-slider">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="testimonial-box-items">
+                <div class="testimonial-image">
+                  <img src="assets/img/testimonial/01.jpg" alt="img" />
+                </div>
+                <div class="testimonial-content">
+                  <div class="star">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                  <p>
+                    From start to finish, my experience at RevAuto patient,
+                    answered all my questions, and helped me drive away in my
+                    dream car. Highly recommend!
+                  </p>
+                  <div class="client-info">
+                    <img src="assets/img/testimonial/client-1.png" alt="img" />
+                    <div class="content">
+                      <h4>Floyd Miles</h4>
+                      <span>Nursing Assistant</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="testimonial-box-items">
+                <div class="testimonial-image">
+                  <img src="assets/img/testimonial/02.jpg" alt="img" />
+                </div>
+                <div class="testimonial-content">
+                  <div class="star">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                  <p>
+                    From start to finish, my experience at RevAuto patient,
+                    answered all my questions, and helped me drive away in my
+                    dream car. Highly recommend!
+                  </p>
+                  <div class="client-info">
+                    <img src="assets/img/testimonial/client-2.png" alt="img" />
+                    <div class="content">
+                      <h4>Darlene Robertson</h4>
+                      <span>Medical Assistant</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="testimonial-box-items">
+                <div class="testimonial-image">
+                  <img src="assets/img/testimonial/01.jpg" alt="img" />
+                </div>
+                <div class="testimonial-content">
+                  <div class="star">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                  <p>
+                    From start to finish, my experience at RevAuto patient,
+                    answered all my questions, and helped me drive away in my
+                    dream car. Highly recommend!
+                  </p>
+                  <div class="client-info">
+                    <img src="assets/img/testimonial/client-1.png" alt="img" />
+                    <div class="content">
+                      <h4>Floyd Miles</h4>
+                      <span>Nursing Assistant</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="testimonial-box-items">
+                <div class="testimonial-image">
+                  <img src="assets/img/testimonial/02.jpg" alt="img" />
+                </div>
+                <div class="testimonial-content">
+                  <div class="star">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                  <p>
+                    From start to finish, my experience at RevAuto patient,
+                    answered all my questions, and helped me drive away in my
+                    dream car. Highly recommend!
+                  </p>
+                  <div class="client-info">
+                    <img src="assets/img/testimonial/client-2.png" alt="img" />
+                    <div class="content">
+                      <h4>Darlene Robertson</h4>
+                      <span>Medical Assistant</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="testimonial-box-items">
+                <div class="testimonial-image">
+                  <img src="assets/img/testimonial/01.jpg" alt="img" />
+                </div>
+                <div class="testimonial-content">
+                  <div class="star">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                  <p>
+                    From start to finish, my experience at RevAuto patient,
+                    answered all my questions, and helped me drive away in my
+                    dream car. Highly recommend!
+                  </p>
+                  <div class="client-info">
+                    <img src="assets/img/testimonial/client-1.png" alt="img" />
+                    <div class="content">
+                      <h4>Floyd Miles</h4>
+                      <span>Nursing Assistant</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-dot-2 text-center pt-5">
+            <div class="dots"></div>
+          </div>
+        </div>
+      </div>
+    </section> --}}
+
+    <!-- News Section Start -->
+    {{-- <section class="news-section section-padding fix">
+      <div class="container">
+        <div class="section-title-area">
+          <div class="section-title">
+            <h6 class="wow fadeInUp">Latest News</h6>
+            <h2 class="wow fadeInUp" data-wow-delay=".3s">
+              Check out our blog <br />
+              posts
+            </h2>
+          </div>
+          <a
+            href="news.html"
+            class="theme-btn wow fadeInUp"
+            data-wow-delay=".5s"
+            >View More <i class="fa-regular fa-car"></i
+          ></a>
+        </div>
+        <div class="row">
+          <div
+            class="col-xl-4 col-lg-6 col-md-6 img-custom-anim-top wow"
+            data-wow-delay=".3s"
+          >
+            <div class="news-box-items">
+              <div class="news-image">
+                <img src="assets/img/news/01.jpg" alt="img" />
+              </div>
+              <div class="news-content">
+                <h3>
+                  <a href="news-details.html"
+                    >What to Look for When Buying a Pre-Owned Car</a
+                  >
+                </h3>
+                <p>
+                  From luxury and economy cars and find out which best suits
+                  your lifestyle.
+                </p>
+                <div class="link-btn-area">
+                  <a href="news-details.html" class="link">Read More</a>
+                  <a href="news-details.html" class="arrow-icon">
+                    <i class="fa-sharp fa-regular fa-arrow-up-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-xl-4 col-lg-6 col-md-6 img-custom-anim-top wow"
+            data-wow-delay=".5s"
+          >
+            <div class="news-box-items">
+              <div class="news-image">
+                <img src="assets/img/news/02.jpg" alt="img" />
+              </div>
+              <div class="news-content">
+                <h3>
+                  <a href="news-details.html"
+                    >Luxury Cars Economy Cars Which is Right for You</a
+                  >
+                </h3>
+                <p>
+                  From luxury and economy cars and find out which best suits
+                  your lifestyle.
+                </p>
+                <div class="link-btn-area">
+                  <a href="news-details.html" class="link">Read More</a>
+                  <a href="news-details.html" class="arrow-icon">
+                    <i class="fa-sharp fa-regular fa-arrow-up-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-xl-4 col-lg-6 col-md-6 img-custom-anim-top wow"
+            data-wow-delay=".7s"
+          >
+            <div class="news-box-items">
+              <div class="news-image">
+                <img src="assets/img/news/03.jpg" alt="img" />
+              </div>
+              <div class="news-content">
+                <h3>
+                  <a href="news-details.html"
+                    >Understanding Car Financing: What You Need to Know</a
+                  >
+                </h3>
+                <p>
+                  From luxury and economy cars and find out which best suits
+                  your lifestyle.
+                </p>
+                <div class="link-btn-area">
+                  <a href="news-details.html" class="link">Read More</a>
+                  <a href="news-details.html" class="arrow-icon">
+                    <i class="fa-sharp fa-regular fa-arrow-up-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section> --}}
+
+    <!-- Footer section started -->
+    {{-- <footer class="footer-3">
+      <!-- contact info -->
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6 col-lg-3">
+            <div class="footer-3-contact">
+              <div class="icon">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div class="content">
+                <span>Contact Us</span>
+                <p>contact@revauto.com</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="footer-3-contact">
+              <div class="icon">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div class="content">
+                <span>Call Us</span>
+                <p>+880 1218 123123</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="footer-3-contact">
+              <div class="icon">
+                <i class="fa-solid fa-comments"></i>
+              </div>
+              <div class="content">
+                <span>Live Chat</span>
+                <p>Sunday - Friday 24/7</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="footer-3-contact">
+              <div class="icon">
+                <i class="fa-solid fa-location-crosshairs"></i>
+              </div>
+              <div class="content">
+                <span>Location</span>
+                <p>123 - Store Location</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <hr />
+      </div>
+
+      <div class="container">
+        <div class="footer-widgets-wrapper">
+          <div class="row">
+            <div
+              class="col-xl-3 col-lg-4 col-md-6 wow fadeInUp"
+              data-wow-delay=".2s"
+            >
+              <div class="single-footer-widget">
+                <img src="assets/img/logo/white-logo.svg" alt="RevAuto" />
+                <p class="my-3 fs-6">
+                  Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                </p>
+
+                <div class="footer-3-social-wrapper">
+                  <a href="#">
+                    <i class="fa-brands fa-facebook-f"></i>
+                  </a>
+
+                  <a href="#">
+                    <i class="fa-brands fa-twitter"></i>
+                  </a>
+
+                  <a href="#">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                  </a>
+                  <a href="#">
+                    <i class="fa-brands fa-youtube"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="col-xl-3 col-lg-4 col-md-6 wow fadeInUp"
+              data-wow-delay=".4s"
+            >
+              <div class="single-footer-widget">
+                <div class="widget-head">
+                  <h3>Explore</h3>
+                </div>
+                <ul class="list-items">
+                  <li>
+                    <a href="service.html"> Services </a>
+                  </li>
+                  <li>
+                    <a href="project.html"> Portfolio </a>
+                  </li>
+                  <li>
+                    <a href="faq.html"> Faq </a>
+                  </li>
+                  <li>
+                    <a href="news.html"> Our Blog </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div
+              class="col-xl-3 col-lg-4 col-md-6 wow fadeInUp"
+              data-wow-delay=".6s"
+            >
+              <div class="single-footer-widget">
+                <div class="widget-head">
+                  <h3>Find a car</h3>
+                </div>
+                <ul class="list-items">
+                  <li>
+                    <a href="shop.html"> Our Shop </a>
+                  </li>
+                  <li>
+                    <a href="car.html"> Cart </a>
+                  </li>
+                  <li>
+                    <a href="checkout.html"> Checkout </a>
+                  </li>
+                  <li>
+                    <a href="contact.html"> Contact Us </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div
+              class="col-xl-3 col-lg-4 col-md-6 wow fadeInUp"
+              data-wow-delay=".8s"
+            >
+              <div class="single-footer-widget">
+                <div class="widget-head">
+                  <h3>Get In Touch</h3>
+                </div>
+                <ul class="contact-list">
+                  <li>Valentin, Street Road 27, New York. USA - 752252</li>
+                  <li>
+                    <a href="tel:2395550108">(239) 555-0108</a>
+                  </li>
+                  <li>
+                    <a href="mailto:info@example.com">info@example.com</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom-wrapper">
+          <p class="wow fadeInUp" data-wow-delay=".5s">
+            © 2024 RevAuto. All rights reserved.
+          </p>
+          <div class="d-flex align-items-center gap-2">
+            <p>
+              <a href="contact.html" class="wow fadeInUp" data-wow-delay=".7s"
+                >Privacy Policy</a
+              >
+            </p>
+            <p>
+              <a href="contact.html" class="wow fadeInUp" data-wow-delay=".3s"
+                >Terms of Use</a
+              >
+            </p>
+          </div>
+
+          <div class="d-flex gap-2 align-items-center">
+            <p>We Accept:</p>
+            <div>
+              <i class="fa-brands fa-cc-mastercard fs-3"></i>
+            </div>
+            <div>
+              <i class="fa-brands fa-cc-visa fs-3"></i>
+            </div>
+            <div>
+              <i class="fa-brands fa-cc-stripe fs-3"></i>
+            </div>
+            <div>
+              <i class="fa-brands fa-cc-paypal fs-3"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer> --}}
+
+    <!--<< All JS Plugins >>-->
+    <script src="{{asset('assets/js/jquery-3.7.1.min.js')}}"></script>
+    <!--<< Viewport Js >>-->
+    <script src="{{asset('assets/js/viewport.jquery.js')}}"></script>
+    <!--<< Bootstrap Js >>-->
+    <script src="{{asset('assets/js/bootstrap.bundle.min.js')}}"></script>
+    <!--<< Nice Select Js >>-->
+    <script src="{{asset('assets/js/jquery.nice-select.min.js')}}"></script>
+    <!--<< Waypoints Js >>-->
+    <script src="{{asset('assets/js/jquery.waypoints.js')}}"></script>
+    <!--<< Counterup Js >>-->
+    <script src="{{asset('assets/js/jquery.counterup.min.js')}}"></script>
+    <!--<< Swiper Slider Js >>-->
+    <script src="{{asset('assets/js/swiper-bundle.min.js')}}"></script>
+    <!--<< MeanMenu Js >>-->
+    <script src="{{asset('assets/js/jquery.meanmenu.min.js')}}"></script>
+    <!--<< Magnific Popup Js >>-->
+    <script src="{{asset('assets/js/jquery.magnific-popup.min.js')}}"></script>
+    <!--<< Wow Animation Js >>-->
+    <script src="{{asset('assets/js/wow.min.js')}}"></script>
+    <!--<< Main.js >>-->
+    <script src="{{asset('assets/js/main.js')}}"></script>
+    @yield('js')
+  </body>
+</html>
